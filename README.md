@@ -4,6 +4,8 @@ Software engineer from Lima, Peru 🇵🇪, now a master's student in Informatio
 
 Before that, I spent almost two years at NTT DATA as an iOS engineer, working on the mobile banking apps of two clients, Interbank and Scotiabank.
 
+**Portfolio: [sebastianleonca.github.io](https://sebastianleonca.github.io)**
+
 ## Projects
 
 - **[ledger-api](https://github.com/SebastianLeonCa/ledger-api)**: a payments API in Java and Spring Boot. It keeps a double-entry ledger, and retrying a transfer never charges twice.
